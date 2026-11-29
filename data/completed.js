@@ -80,6 +80,7 @@ window.completedData = {
     { name: '邂逅', filter: '2PL', badge: '2PL', meta: '2日' },
     { name: 'エルズ・コール', filter: '4PL', badge: '4PL', meta: '2日' },
     { name: 'オトギバラシ', filter: '2PL', badge: '2PL', meta: '2日' },
+    { name: '嗤う人間師', filter: '4PL', badge: '4PL', meta: '1日' },    
   ],
   ongoing: [
     { name: '黄身と蜂蜜', filter: 'タイマン', badge: 'タイマン', meta: '継続' },
@@ -114,7 +115,6 @@ window.completedData = {
   ],
   planned: [
     { name: '遺暑', filter: 'タイマン', badge: 'タイマン', meta: '半日' },
-    { name: '嗤う人間師', filter: '4PL', badge: '4PL', meta: '1日' },    
     { name: 'かいぶつたちとマホラカルト', filter: '4PL', badge: '4PL', meta: '1日' },
    
     
